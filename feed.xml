@@ -6,7 +6,15 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 19:55:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:12:23 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Juventus Digest: Ten men, no answers: Como show Juventus how far they have to climb</title>
+    <link>https://stoppagetimefc.com/editions/juventus-digest-2026-12-03.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/juventus-digest-2026-12-03.html</guid>
+    <category>The Weekly Juventus Digest</category>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Kolo Muani's early red card set up a 3-0 loss at Como that left Juventus seventh, and the board backed Spalletti while setting targets for the next three games.</description>
+  </item>
   <item>
     <title>The Weekly Inter Digest: Inter's December examination starts in Frosinone</title>
     <link>https://stoppagetimefc.com/editions/inter-digest-2026-12-03.html</link>
@@ -14,6 +22,22 @@
     <category>The Weekly Inter Digest</category>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <description>Inter beat Genoa twice in four days and now face unbeaten home side Frosinone and a decisive Champions League trip to Dortmund, three points behind leaders Lazio.</description>
+  </item>
+  <item>
+    <title>The Weekly Como Digest: Three past Juventus, then out to Cremonese: Como's week of two faces</title>
+    <link>https://stoppagetimefc.com/editions/como-digest-2026-12-03.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/como-digest-2026-12-03.html</guid>
+    <category>The Weekly Como Digest</category>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Como beat ten-man Juventus 3-0, then a rotated side lost 2-0 to Serie B Cremonese and left the Coppa Italia, before trips to Monza and Real Betis.</description>
+  </item>
+  <item>
+    <title>The Weekly AC Milan Digest: Krösche takes the keys as Amorim's Milan hit their stride</title>
+    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-03.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-03.html</guid>
+    <category>The Weekly AC Milan Digest</category>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Markus Krösche arrives as Milan's CEO of Football with Amorim's side fourth, five points off the top and a busy January window ahead.</description>
   </item>
   <item>
     <title>The Weekly PSG Digest: Without Kvaratskhelia and Doué, Luis Enrique has rebuilt PSG around a 20-year-old false nine</title>
@@ -302,30 +326,6 @@
     <category>The Weekly Barcelona Digest</category>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <description>Barça return from the international break with Cubarsí a doubt, Raphinha chastened and seven games in 21 days, starting with Villarreal at Spotify Camp Nou on Sunday.</description>
-  </item>
-  <item>
-    <title>The Weekly Atletico Madrid Digest: Atlético's November gauntlet starts at Getafe, with history in reach and bodies short</title>
-    <link>https://stoppagetimefc.com/editions/atletico-digest-2026-11-17.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/atletico-digest-2026-11-17.html</guid>
-    <category>The Weekly Atletico Madrid Digest</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Atlético come out of the international break short of Lookman, Pubill and Cuti Romero, with Simeone one win from a La Liga record and four games in eleven days ahead.</description>
-  </item>
-  <item>
-    <title>The Weekly Arsenal Digest: Arsenal Spend the Break Locking the Doors</title>
-    <link>https://stoppagetimefc.com/editions/arsenal-digest-2026-11-17.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/arsenal-digest-2026-11-17.html</guid>
-    <category>The Weekly Arsenal Digest</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Declan Rice has agreed a new five-year Arsenal deal to 2031, with David Raya, Jurrien Timber and Piero Hincapie close behind, turning a quiet international break into Arsenal's biggest week of business.</description>
-  </item>
-  <item>
-    <title>The Weekly Manchester United Digest: Pochettino takes over a club in the bottom three</title>
-    <link>https://stoppagetimefc.com/editions/man-united-digest-2026-11-16.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-united-digest-2026-11-16.html</guid>
-    <category>The Weekly Manchester United Digest</category>
-    <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Manchester United sacked Michael Carrick with the team 18th and hired Mauricio Pochettino, who starts on November 18 and makes his debut at Anfield on November 22.</description>
   </item>
 </channel>
 </rss>
