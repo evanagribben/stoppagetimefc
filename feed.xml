@@ -6,7 +6,15 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 19:24:01 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 02:01:22 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Soccer Digest: Eight Points From Thirteen Games: United's Fall Reaches Old Trafford</title>
+    <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-04.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/soccer-digest-2026-12-04.html</guid>
+    <category>The Weekly Soccer Digest</category>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Manchester United sit 19th with eight points and host Coventry on Saturday, with Mauricio Pochettino winless in three league games since replacing Michael Carrick.</description>
+  </item>
   <item>
     <title>The Weekly Juventus Digest: Ten men, no answers: Como show Juventus how far they have to climb</title>
     <link>https://stoppagetimefc.com/editions/juventus-digest-2026-12-03.html</link>
@@ -318,14 +326,6 @@
     <category>The Weekly Real Madrid Digest</category>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <description>Vinicius returns from the break with five Brazil goals, Tchouameni is a doubt and Madrid face three home games in eight days, starting with Celta Vigo.</description>
-  </item>
-  <item>
-    <title>The Weekly Barcelona Digest: A costly break: Cubarsí a doubt as Barça face seven games in 21 days</title>
-    <link>https://stoppagetimefc.com/editions/barcelona-digest-2026-11-17.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/barcelona-digest-2026-11-17.html</guid>
-    <category>The Weekly Barcelona Digest</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Barça return from the international break with Cubarsí a doubt, Raphinha chastened and seven games in 21 days, starting with Villarreal at Spotify Camp Nou on Sunday.</description>
   </item>
 </channel>
 </rss>
