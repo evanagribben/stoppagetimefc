@@ -6,7 +6,15 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 08:51:32 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 22:43:57 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Liverpool Digest: Stamford Bridge laid bare Liverpool's midfield. Porto is the next exam.</title>
+    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-07.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-12-07.html</guid>
+    <category>The Weekly Liverpool Digest</category>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Liverpool lost 3-0 at Chelsea with Barcola sent off; Iraola called it the worst half of the season, and Porto visit Anfield next in the Champions League.</description>
+  </item>
   <item>
     <title>The Weekly Soccer Digest: Eight Points From Thirteen Games: United's Fall Reaches Old Trafford</title>
     <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-04.html</link>
@@ -318,14 +326,6 @@
     <category>The Weekly Bayern Munich Digest</category>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <description>Vincent Kompany returns for Friday's game with Koln after his October collapse, inheriting an unbeaten Bayern side level on points with Dortmund and short of Neuer and Davies.</description>
-  </item>
-  <item>
-    <title>The Weekly Real Madrid Digest: Vinícius returns with five goals, and Mourinho has a choice to make</title>
-    <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-11-17.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/real-madrid-digest-2026-11-17.html</guid>
-    <category>The Weekly Real Madrid Digest</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Vinicius returns from the break with five Brazil goals, Tchouameni is a doubt and Madrid face three home games in eight days, starting with Celta Vigo.</description>
   </item>
 </channel>
 </rss>
