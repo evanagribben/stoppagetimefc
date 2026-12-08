@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 22:43:57 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:07:25 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Manchester United Digest: Blocked at the gates, United finally win</title>
+    <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-07.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-united-digest-2026-12-07.html</guid>
+    <category>The Weekly Manchester United Digest</category>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Fans blocked the team bus before United beat Coventry 3-1 for Mauricio Pochettino's first win, but they remain 19th with RB Leipzig next.</description>
+  </item>
+  <item>
+    <title>The Weekly Manchester City Digest: 958 pages, an appeal clock and a regulator at the door</title>
+    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-12-07.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-12-07.html</guid>
+    <category>The Weekly Manchester City Digest</category>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The Premier League published its full 958-page ruling against City as the regulator opened suitability checks and the appeal clock ran toward December 24.</description>
+  </item>
   <item>
     <title>The Weekly Liverpool Digest: Stamford Bridge laid bare Liverpool's midfield. Porto is the next exam.</title>
     <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-07.html</link>
@@ -14,6 +30,14 @@
     <category>The Weekly Liverpool Digest</category>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <description>Liverpool lost 3-0 at Chelsea with Barcola sent off; Iraola called it the worst half of the season, and Porto visit Anfield next in the Champions League.</description>
+  </item>
+  <item>
+    <title>The Weekly Chelsea Digest: A late escape, then a statement: how Alonso's Chelsea turned their week around</title>
+    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-12-07.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-12-07.html</guid>
+    <category>The Weekly Chelsea Digest</category>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Two stoppage-time goals against Crystal Palace and a 3-0 win over Liverpool lifted Chelsea to seventh and eased the pressure on Xabi Alonso before Manchester City.</description>
   </item>
   <item>
     <title>The Weekly Soccer Digest: Eight Points From Thirteen Games: United's Fall Reaches Old Trafford</title>
@@ -302,30 +326,6 @@
     <category>The Weekly Como Digest</category>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <description>A new tibia setback for Moise Kean leaves Tasos Douvikas as the only fit Como striker for four home games in 12 days, starting with Cagliari on Saturday and AEK Athens on Tuesday.</description>
-  </item>
-  <item>
-    <title>The Weekly AC Milan Digest: Five points back, three games in nine days: Amorim's Milan restart the chase</title>
-    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-11-19.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-11-19.html</guid>
-    <category>The Weekly AC Milan Digest</category>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Fourth and five points off the top, Amorim's Milan resume against Frosinone at San Siro before a pivotal Europa League trip to Olympiacos.</description>
-  </item>
-  <item>
-    <title>The Weekly PSG Digest: Eleven straight wins, and the injured stars are almost back</title>
-    <link>https://stoppagetimefc.com/editions/psg-digest-2026-11-18.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-11-18.html</guid>
-    <category>The Weekly PSG Digest</category>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <description>PSG return from the international break at Nice chasing a 12th straight win, with Dembélé, Marquinhos and Nuno Mendes close to fitness and Doué a doubt.</description>
-  </item>
-  <item>
-    <title>The Weekly Bayern Munich Digest: Kompany comes home: Bayern's coach returns for Köln, and the unbeaten interregnum ends</title>
-    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-11-18.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-11-18.html</guid>
-    <category>The Weekly Bayern Munich Digest</category>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Vincent Kompany returns for Friday's game with Koln after his October collapse, inheriting an unbeaten Bayern side level on points with Dortmund and short of Neuer and Davies.</description>
   </item>
 </channel>
 </rss>
