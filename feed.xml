@@ -6,7 +6,31 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 19:22:44 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 08:32:58 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly PSG Digest: One shot on target, one point: how PSG escaped Villa Park</title>
+    <link>https://stoppagetimefc.com/editions/psg-digest-2026-12-09.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-12-09.html</guid>
+    <category>The Weekly PSG Digest</category>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Willian Pacho's late header rescued a 1-1 draw at Aston Villa on a night Luis Enrique called one of PSG's worst, leaving the top eight still to be won in January.</description>
+  </item>
+  <item>
+    <title>The Weekly Borussia Dortmund Digest: Back on top, out of the cup: Kovac's Dortmund meet Inter at a crossroads</title>
+    <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-12-09.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/dortmund-digest-2026-12-09.html</guid>
+    <category>The Weekly Borussia Dortmund Digest</category>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Dortmund lead the Bundesliga after a 1-0 derby win at Schalke but were routed 5-2 in the cup at Frankfurt, and now host Inter with a top-eight Champions League place in reach.</description>
+  </item>
+  <item>
+    <title>The Weekly Bayern Munich Digest: Five at home to Slavia: how Bayern's defence came apart</title>
+    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-12-09.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-12-09.html</guid>
+    <category>The Weekly Bayern Munich Digest</category>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Slavia Prague's 5-3 win in Munich ended a 40-game home run, exposed a fragile Bayern defence and left a Champions League play-off looming before Sunday's trip to Hoffenheim.</description>
+  </item>
   <item>
     <title>The Weekly Real Madrid Digest: Eight points adrift in Spain, Madrid carry a perfect European record to the Emirates</title>
     <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-08.html</link>
@@ -302,30 +326,6 @@
     <category>The Weekly Manchester United Digest</category>
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
     <description>Mauricio Pochettino's first game as Manchester United head coach ended 4-0 at Anfield after an eighth-minute red card, leaving United 19th with 8 points.</description>
-  </item>
-  <item>
-    <title>The Weekly Manchester City Digest: Four without a win, and De Bruyne is coming back</title>
-    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-11-23.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-11-23.html</guid>
-    <category>The Weekly Manchester City Digest</category>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>City drew with Fulham for a fourth league game without a win, and now host a depleted Napoli and Kevin De Bruyne before a trip to leaders Arsenal.</description>
-  </item>
-  <item>
-    <title>The Weekly Liverpool Digest: Wirtz and Ngumoha run riot as Liverpool take Pochettino's United apart</title>
-    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-11-23.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-11-23.html</guid>
-    <category>The Weekly Liverpool Digest</category>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Liverpool beat ten-man Manchester United 4-0 at Anfield as Wirtz and Ngumoha ran riot, a statement win before Wednesday's Champions League trip to Club Brugge.</description>
-  </item>
-  <item>
-    <title>The Weekly Chelsea Digest: Fragile at the Bridge: Leeds rout lays bare what Alonso's Chelsea lack</title>
-    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-11-23.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-11-23.html</guid>
-    <category>The Weekly Chelsea Digest</category>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Leeds won 4-1 at Stamford Bridge, exposing a fragile Chelsea side as Xabi Alonso keeps the owners' backing before Friday's trip to Nottingham Forest.</description>
   </item>
 </channel>
 </rss>
