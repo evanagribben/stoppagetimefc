@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 05:34:17 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 23:20:54 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Manchester United Digest: Twenty-eight shots against, twenty-five for, one point</title>
+    <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-14.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-united-digest-2026-12-14.html</guid>
+    <category>The Weekly Manchester United Digest</category>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>United survived 28 Leipzig shots for a 1-1 draw, then lost 2-1 at Crystal Palace despite 25 shots of their own, and stay 19th before Arsenal.</description>
+  </item>
+  <item>
+    <title>The Weekly Liverpool Digest: Chances everywhere, goals nowhere: Liverpool's week of near-misses</title>
+    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</guid>
+    <category>The Weekly Liverpool Digest</category>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Liverpool lost late to Porto and drew 0-0 with Leeds despite creating chances, leaving Iraola's side winless in three before Bournemouth visit in the Carabao Cup.</description>
+  </item>
   <item>
     <title>The Weekly Soccer Digest: 958 pages, one appeal, and the reckoning Manchester City cannot postpone</title>
     <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-11.html</link>
@@ -310,22 +326,6 @@
     <category>The Weekly PSG Digest</category>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <description>Two ACL tears in a month have cost PSG both first-choice wingers as Luis Enrique's side take a 12-game winning run into tonight's Champions League meeting with Roma.</description>
-  </item>
-  <item>
-    <title>The Weekly Borussia Dortmund Digest: A point at the Emirates, top of the Bundesliga: Dortmund's week of statements</title>
-    <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-11-25.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/dortmund-digest-2026-11-25.html</guid>
-    <category>The Weekly Borussia Dortmund Digest</category>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Dortmund drew 1-1 at Arsenal through Beier after going top of the Bundesliga at Gladbach; Leverkusen visit on Sunday with the lead on the line.</description>
-  </item>
-  <item>
-    <title>The Weekly Bayern Munich Digest: Without Kane and Olise, Bayern begin a winter of improvisation in Lille</title>
-    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-11-25.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-11-25.html</guid>
-    <category>The Weekly Bayern Munich Digest</category>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Harry Kane's ankle surgery and Michael Olise's foot injury strip Bayern of their attack for tonight's Champions League trip to Lille and the run to Christmas.</description>
   </item>
 </channel>
 </rss>
