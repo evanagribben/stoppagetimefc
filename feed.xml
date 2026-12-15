@@ -6,7 +6,7 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 23:20:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:59:08 +0000</lastBuildDate>
   <item>
     <title>The Weekly Manchester United Digest: Twenty-eight shots against, twenty-five for, one point</title>
     <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-14.html</link>
@@ -16,12 +16,28 @@
     <description>United survived 28 Leipzig shots for a 1-1 draw, then lost 2-1 at Crystal Palace despite 25 shots of their own, and stay 19th before Arsenal.</description>
   </item>
   <item>
+    <title>The Weekly Manchester City Digest: Winning on the numbers, losing on the details</title>
+    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-12-14.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-12-14.html</guid>
+    <category>The Weekly Manchester City Digest</category>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>City lost at Barcelona and drew 3-3 with Chelsea despite out-creating them, leaving them six points off Arsenal and 11th in Europe as their appeal opened in London.</description>
+  </item>
+  <item>
     <title>The Weekly Liverpool Digest: Chances everywhere, goals nowhere: Liverpool's week of near-misses</title>
     <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</link>
     <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</guid>
     <category>The Weekly Liverpool Digest</category>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description>Liverpool lost late to Porto and drew 0-0 with Leeds despite creating chances, leaving Iraola's side winless in three before Bournemouth visit in the Carabao Cup.</description>
+  </item>
+  <item>
+    <title>The Weekly Chelsea Digest: Forty-five minutes of the real Alonso, and the habit Chelsea cannot shake</title>
+    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-12-14.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-12-14.html</guid>
+    <category>The Weekly Chelsea Digest</category>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Chelsea led Manchester City 3-2 with six minutes left before a Colwill own goal; Emegha is hurt and Aston Villa visit Stamford Bridge on December 21.</description>
   </item>
   <item>
     <title>The Weekly Soccer Digest: 958 pages, one appeal, and the reckoning Manchester City cannot postpone</title>
@@ -310,22 +326,6 @@
     <category>The Weekly Como Digest</category>
     <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     <description>Headers from Ramón and Da Cunha and a Milla curler beat Cagliari and AEK Athens, lifting Como to third in Europe before Juventus visit on Sunday.</description>
-  </item>
-  <item>
-    <title>The Weekly AC Milan Digest: Final call in Piraeus: can Amorim's Serie A machine finally travel?</title>
-    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-11-26.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-11-26.html</guid>
-    <category>The Weekly AC Milan Digest</category>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Milan visit Olympiacos 28th in the Europa League and nine players short, needing a win to close the gap between their Serie A form and their European slump.</description>
-  </item>
-  <item>
-    <title>The Weekly PSG Digest: Without Doué and Kvaratskhelia, PSG test their 12-game run against Gasperini's Roma</title>
-    <link>https://stoppagetimefc.com/editions/psg-digest-2026-11-25.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-11-25.html</guid>
-    <category>The Weekly PSG Digest</category>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Two ACL tears in a month have cost PSG both first-choice wingers as Luis Enrique's side take a 12-game winning run into tonight's Champions League meeting with Roma.</description>
   </item>
 </channel>
 </rss>
