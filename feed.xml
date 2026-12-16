@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 07:58:10 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:51:01 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Borussia Dortmund Digest: Dortmund go to Leipzig one win from Christmas at the top</title>
+    <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-12-16.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/dortmund-digest-2026-12-16.html</guid>
+    <category>The Weekly Borussia Dortmund Digest</category>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Dortmund lead the Bundesliga by two points after beating Inter and Augsburg, and a win at struggling RB Leipzig on Saturday would keep them top at Christmas.</description>
+  </item>
+  <item>
+    <title>The Weekly Bayern Munich Digest: Eight men down, five days lost: Bayern's December fall</title>
+    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-12-16.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-12-16.html</guid>
+    <category>The Weekly Bayern Munich Digest</category>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Back-to-back defeats to Slavia Prague and Hoffenheim leave an injury-ravaged Bayern fourth in the Bundesliga and 18th in Europe before Werder Bremen visit.</description>
+  </item>
   <item>
     <title>The Weekly Real Madrid Digest: Six from six: Mbappé's record night at the Emirates sends Madrid straight to the last 16</title>
     <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-15.html</link>
@@ -310,22 +326,6 @@
     <category>The Weekly Manchester City Digest</category>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <description>City drew 2-2 at Arsenal in their best display for weeks, yet a denied late penalty and a five-game league winless run frame Maresca's week.</description>
-  </item>
-  <item>
-    <title>The Weekly Liverpool Digest: Frimpong own goal and blunt finishing cost Liverpool a derby they controlled</title>
-    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-11-30.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-11-30.html</guid>
-    <category>The Weekly Liverpool Digest</category>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Liverpool won 3-0 in Bruges but were held 1-1 at Everton, where 21 shots brought one goal and a Frimpong own goal cost two points before Sunderland visit.</description>
-  </item>
-  <item>
-    <title>The Weekly Chelsea Digest: Three defeats, no answers: the week that will define Xabi Alonso's Chelsea</title>
-    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-11-30.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-11-30.html</guid>
-    <category>The Weekly Chelsea Digest</category>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description>The third straight league defeat at Forest leaves Xabi Alonso under real pressure as Chelsea, still backing him, face Crystal Palace and Liverpool in four days.</description>
   </item>
 </channel>
 </rss>
