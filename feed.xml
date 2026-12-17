@@ -6,7 +6,15 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 19:16:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 23:00:16 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Juventus Digest: Rome becomes Spalletti's proving ground after the Monza collapse</title>
+    <link>https://stoppagetimefc.com/editions/juventus-digest-2026-12-17.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/juventus-digest-2026-12-17.html</guid>
+    <category>The Weekly Juventus Digest</category>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Juventus visit Roma on Saturday seventh in Serie A after a home loss to Monza, with Spalletti under pressure and Locatelli and Thuram injured.</description>
+  </item>
   <item>
     <title>The Weekly Inter Digest: Three times behind, three times level: Inter's defence is now the story</title>
     <link>https://stoppagetimefc.com/editions/inter-digest-2026-12-17.html</link>
@@ -14,6 +22,14 @@
     <category>The Weekly Inter Digest</category>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     <description>Inter drew 3-3 with Torino after trailing three times, leaving them five points behind Lazio with a defensive crisis to fix before Lecce and the Supercoppa final.</description>
+  </item>
+  <item>
+    <title>The Weekly Como Digest: Defenders to the rescue: Como turn Bologna around before the Milan test</title>
+    <link>https://stoppagetimefc.com/editions/como-digest-2026-12-17.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/como-digest-2026-12-17.html</guid>
+    <category>The Weekly Como Digest</category>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Defenders Jacobo Ramon and Alex Valle scored six minutes apart as Como came from behind to beat Bologna 2-1 and set up a top-five meeting with Milan at San Siro.</description>
   </item>
   <item>
     <title>The Weekly AC Milan Digest: Last stop of 2026: Milan and Como, one point apart</title>
@@ -310,22 +326,6 @@
     <category>The Weekly Real Madrid Digest</category>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <description>Real Madrid lost 2-1 to Alaves and Bellingham was sent off, so Mourinho's side head to Real Sociedad six points behind Barcelona.</description>
-  </item>
-  <item>
-    <title>The Weekly Barcelona Digest: Five clear, and Atlético next: Barça's chance to stretch the title race</title>
-    <link>https://stoppagetimefc.com/editions/barcelona-digest-2026-12-01.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/barcelona-digest-2026-12-01.html</guid>
-    <category>The Weekly Barcelona Digest</category>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Barça host Atlético on Wednesday five points clear after a 5-1 win at Deportivo, but without Frenkie de Jong, Marc Bernal or the suspended Fermín López.</description>
-  </item>
-  <item>
-    <title>The Weekly Atletico Madrid Digest: Second in LaLiga, six away wins running, and a second date with Barcelona</title>
-    <link>https://stoppagetimefc.com/editions/atletico-digest-2026-12-01.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/atletico-digest-2026-12-01.html</guid>
-    <category>The Weekly Atletico Madrid Digest</category>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Wins over Viking and at Elche lifted Atlético to second in LaLiga before Wednesday's trip to a Barcelona side five points clear.</description>
   </item>
 </channel>
 </rss>
