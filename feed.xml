@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 14:54:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 20:47:09 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Real Madrid Digest: One door shut, one star benched: Mourinho and his Brazilian problem close out 2026</title>
+    <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-22.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-22.html</guid>
+    <category>The Weekly Real Madrid Digest</category>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Endrick asked to leave and Mourinho shut the door, Vinícius was benched again, and a double from Mbappé at Riazor ended 2026 eight points behind Barcelona.</description>
+  </item>
+  <item>
+    <title>The Weekly Barcelona Digest: Barcelona reach Christmas eight points clear, and the scary part is who is coming back</title>
+    <link>https://stoppagetimefc.com/editions/barcelona-digest-2026-12-22.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/barcelona-digest-2026-12-22.html</guid>
+    <category>The Weekly Barcelona Digest</category>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Barcelona close 2026 eight points clear at the top of La Liga after 12 straight wins, with Lamine Yamal targeting a return in the January 2 derby at Espanyol.</description>
+  </item>
   <item>
     <title>The Weekly Manchester United Digest: Bottom at Christmas for the first time since 1936</title>
     <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-21.html</link>
@@ -310,22 +326,6 @@
     <category>The Weekly Juventus Digest</category>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <description>Kolo Muani's early red card set up a 3-0 loss at Como that left Juventus seventh, and the board backed Spalletti while setting targets for the next three games.</description>
-  </item>
-  <item>
-    <title>The Weekly Inter Digest: Inter's December examination starts in Frosinone</title>
-    <link>https://stoppagetimefc.com/editions/inter-digest-2026-12-03.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/inter-digest-2026-12-03.html</guid>
-    <category>The Weekly Inter Digest</category>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Inter beat Genoa twice in four days and now face unbeaten home side Frosinone and a decisive Champions League trip to Dortmund, three points behind leaders Lazio.</description>
-  </item>
-  <item>
-    <title>The Weekly Como Digest: Three past Juventus, then out to Cremonese: Como's week of two faces</title>
-    <link>https://stoppagetimefc.com/editions/como-digest-2026-12-03.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/como-digest-2026-12-03.html</guid>
-    <category>The Weekly Como Digest</category>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Como beat ten-man Juventus 3-0, then a rotated side lost 2-0 to Serie B Cremonese and left the Coppa Italia, before trips to Monza and Real Betis.</description>
   </item>
 </channel>
 </rss>
