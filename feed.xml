@@ -6,7 +6,7 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 00:23:24 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 06:58:41 +0000</lastBuildDate>
   <item>
     <title>The Weekly Manchester United Digest: Bottom at Christmas for the first time since 1936</title>
     <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-21.html</link>
@@ -14,6 +14,14 @@
     <category>The Weekly Manchester United Digest</category>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     <description>A 3-2 defeat at Arsenal leaves United bottom at Christmas for the first time since 1936, two points from safety, with Forest and Sunderland next at Old Trafford.</description>
+  </item>
+  <item>
+    <title>The Weekly Manchester City Digest: Haaland keeps City in the hunt, but the goalkeeper question will not go away</title>
+    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-12-21.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-12-21.html</guid>
+    <category>The Weekly Manchester City Digest</category>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Erling Haaland scored twice to beat Hull and keep City six points behind Arsenal, but another Donnarumma error clouds a festive run that starts at Newcastle.</description>
   </item>
   <item>
     <title>The Weekly Liverpool Digest: Gakpo's late header buys Iraola breathing room before Boxing Day at Hull</title>
@@ -318,14 +326,6 @@
     <category>The Weekly Como Digest</category>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <description>Como beat ten-man Juventus 3-0, then a rotated side lost 2-0 to Serie B Cremonese and left the Coppa Italia, before trips to Monza and Real Betis.</description>
-  </item>
-  <item>
-    <title>The Weekly AC Milan Digest: Krösche takes the keys as Amorim's Milan hit their stride</title>
-    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-03.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-03.html</guid>
-    <category>The Weekly AC Milan Digest</category>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Markus Krösche arrives as Milan's CEO of Football with Amorim's side fourth, five points off the top and a busy January window ahead.</description>
   </item>
 </channel>
 </rss>
