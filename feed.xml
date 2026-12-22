@@ -6,7 +6,31 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 17:49:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:23:24 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Manchester United Digest: Bottom at Christmas for the first time since 1936</title>
+    <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-21.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-united-digest-2026-12-21.html</guid>
+    <category>The Weekly Manchester United Digest</category>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A 3-2 defeat at Arsenal leaves United bottom at Christmas for the first time since 1936, two points from safety, with Forest and Sunderland next at Old Trafford.</description>
+  </item>
+  <item>
+    <title>The Weekly Liverpool Digest: Gakpo's late header buys Iraola breathing room before Boxing Day at Hull</title>
+    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-21.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-12-21.html</guid>
+    <category>The Weekly Liverpool Digest</category>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Cody Gakpo's late header beat Tottenham 2-1 and steadied Liverpool's December before a Boxing Day trip to Hull without the suspended Ronald Araujo.</description>
+  </item>
+  <item>
+    <title>The Weekly Chelsea Digest: One striker, one comeback and a chance to climb to sixth</title>
+    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-12-21.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-12-21.html</guid>
+    <category>The Weekly Chelsea Digest</category>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Chelsea host unbeaten Aston Villa with Welbeck the only fit striker, João Pedro back in training and sixth place on offer.</description>
+  </item>
   <item>
     <title>The Weekly Soccer Digest: Manchester City's appeal ends, and the hardest question is still to come</title>
     <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-18.html</link>
@@ -302,30 +326,6 @@
     <category>The Weekly AC Milan Digest</category>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <description>Markus Krösche arrives as Milan's CEO of Football with Amorim's side fourth, five points off the top and a busy January window ahead.</description>
-  </item>
-  <item>
-    <title>The Weekly PSG Digest: Without Kvaratskhelia and Doué, Luis Enrique has rebuilt PSG around a 20-year-old false nine</title>
-    <link>https://stoppagetimefc.com/editions/psg-digest-2026-12-02.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-12-02.html</guid>
-    <category>The Weekly PSG Digest</category>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Two ruptured ACLs have stripped PSG's left flank, so Luis Enrique has rebuilt the attack around Senny Mayulu as a false nine, with Dembélé wide and January buys on hold.</description>
-  </item>
-  <item>
-    <title>The Weekly Borussia Dortmund Digest: Wronged, beaten, still top: Dortmund take a one-point lead into a cup night in Frankfurt</title>
-    <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-12-02.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/dortmund-digest-2026-12-02.html</guid>
-    <category>The Weekly Borussia Dortmund Digest</category>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Dortmund lost their unbeaten league record to Leverkusen amid anger at the referee, yet still top the Bundesliga before tonight's DFB-Pokal tie at Frankfurt.</description>
-  </item>
-  <item>
-    <title>The Weekly Bayern Munich Digest: Pavlović up front, Ulreich in goal: Bayern's improvised December</title>
-    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-12-02.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-12-02.html</guid>
-    <category>The Weekly Bayern Munich Digest</category>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Bayern lost at Lille and drew at Hamburg before Aleksandar Pavlović, playing as a stand-in striker, scored a hat-trick in a 6-1 cup rout of Hertha ahead of Friday's visit of Paderborn.</description>
   </item>
 </channel>
 </rss>
