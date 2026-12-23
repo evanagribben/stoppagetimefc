@@ -6,7 +6,7 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 20:47:09 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 01:14:22 +0000</lastBuildDate>
   <item>
     <title>The Weekly Real Madrid Digest: One door shut, one star benched: Mourinho and his Brazilian problem close out 2026</title>
     <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-22.html</link>
@@ -22,6 +22,22 @@
     <category>The Weekly Barcelona Digest</category>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <description>Barcelona close 2026 eight points clear at the top of La Liga after 12 straight wins, with Lamine Yamal targeting a return in the January 2 derby at Espanyol.</description>
+  </item>
+  <item>
+    <title>The Weekly Atletico Madrid Digest: Third at Christmas, and Simeone still wants more</title>
+    <link>https://stoppagetimefc.com/editions/atletico-digest-2026-12-22.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/atletico-digest-2026-12-22.html</guid>
+    <category>The Weekly Atletico Madrid Digest</category>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Atlético end 2026 third after a 2-0 win at Celta, but Simeone says it brings no peace of mind as a January of decisions on strikers and full-backs looms.</description>
+  </item>
+  <item>
+    <title>The Weekly Arsenal Digest: Top at Christmas, and nowhere near comfortable</title>
+    <link>https://stoppagetimefc.com/editions/arsenal-digest-2026-12-22.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/arsenal-digest-2026-12-22.html</guid>
+    <category>The Weekly Arsenal Digest</category>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Arsenal are top of the Premier League at Christmas and six points clear, but eight matches without a clean sheet have turned the title defence nervy.</description>
   </item>
   <item>
     <title>The Weekly Manchester United Digest: Bottom at Christmas for the first time since 1936</title>
@@ -310,22 +326,6 @@
     <category>The Weekly Chelsea Digest</category>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <description>Two stoppage-time goals against Crystal Palace and a 3-0 win over Liverpool lifted Chelsea to seventh and eased the pressure on Xabi Alonso before Manchester City.</description>
-  </item>
-  <item>
-    <title>The Weekly Soccer Digest: Eight Points From Thirteen Games: United's Fall Reaches Old Trafford</title>
-    <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-04.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/soccer-digest-2026-12-04.html</guid>
-    <category>The Weekly Soccer Digest</category>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Manchester United sit 19th with eight points and host Coventry on Saturday, with Mauricio Pochettino winless in three league games since replacing Michael Carrick.</description>
-  </item>
-  <item>
-    <title>The Weekly Juventus Digest: Ten men, no answers: Como show Juventus how far they have to climb</title>
-    <link>https://stoppagetimefc.com/editions/juventus-digest-2026-12-03.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/juventus-digest-2026-12-03.html</guid>
-    <category>The Weekly Juventus Digest</category>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Kolo Muani's early red card set up a 3-0 loss at Como that left Juventus seventh, and the board backed Spalletti while setting targets for the next three games.</description>
   </item>
 </channel>
 </rss>
