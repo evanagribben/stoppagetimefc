@@ -6,7 +6,15 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 21:14:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 01:47:07 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly PSG Digest: Eight clear, two wingers down: the January question facing PSG</title>
+    <link>https://stoppagetimefc.com/editions/psg-digest-2026-12-23.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-12-23.html</guid>
+    <category>The Weekly PSG Digest</category>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>PSG break for winter eight points clear in Ligue 1, but injuries to Doué and Kvaratskhelia have opened a January debate Luis Enrique insists he will not settle with a stopgap.</description>
+  </item>
   <item>
     <title>The Weekly Borussia Dortmund Digest: Nine men, no answers, third at Christmas</title>
     <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-12-23.html</link>
@@ -318,14 +326,6 @@
     <category>The Weekly Manchester United Digest</category>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <description>Fans blocked the team bus before United beat Coventry 3-1 for Mauricio Pochettino's first win, but they remain 19th with RB Leipzig next.</description>
-  </item>
-  <item>
-    <title>The Weekly Manchester City Digest: 958 pages, an appeal clock and a regulator at the door</title>
-    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-12-07.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-12-07.html</guid>
-    <category>The Weekly Manchester City Digest</category>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <description>The Premier League published its full 958-page ruling against City as the regulator opened suitability checks and the appeal clock ran toward December 24.</description>
   </item>
 </channel>
 </rss>
