@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 12:18:24 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 20:23:47 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Real Madrid Digest: Mourinho shuts the January door and bets on the squad he has</title>
+    <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-29.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-29.html</guid>
+    <category>The Weekly Real Madrid Digest</category>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Real Madrid head into 2027 eight points behind Barcelona, with Mourinho blocking January sales, Endrick told to stay and Rodrygo close to returning against Getafe.</description>
+  </item>
+  <item>
+    <title>The Weekly Barcelona Digest: Yamal is back, and the derby that opens 2027 is harder than the table says</title>
+    <link>https://stoppagetimefc.com/editions/barcelona-digest-2026-12-29.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/barcelona-digest-2026-12-29.html</guid>
+    <category>The Weekly Barcelona Digest</category>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Lamine Yamal is back in training as Barcelona open 2027 at an unbeaten Espanyol, chasing a 13th straight win with an eight-point lead in La Liga.</description>
+  </item>
   <item>
     <title>The Weekly Manchester United Digest: Out of the bottom three, but the climb has only started</title>
     <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-28.html</link>
@@ -310,22 +326,6 @@
     <category>The Weekly Inter Digest</category>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <description>Inter lost 2-1 at Dortmund to a 95th-minute goal after a 4-4 at Frosinone, leaving a depleted defence in emergency before Torino.</description>
-  </item>
-  <item>
-    <title>The Weekly Como Digest: A point of pride in Seville: Como stop the slide at Betis</title>
-    <link>https://stoppagetimefc.com/editions/como-digest-2026-12-10.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/como-digest-2026-12-10.html</guid>
-    <category>The Weekly Como Digest</category>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Como drew 0-0 at Real Betis to stay fourth in the Champions League after a week of defeats to Cremonese and Monza, with Bologna next.</description>
-  </item>
-  <item>
-    <title>The Weekly AC Milan Digest: Seventy-two hours without Rabiot: Sunderland, then Napoli</title>
-    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-10.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-10.html</guid>
-    <category>The Weekly AC Milan Digest</category>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Milan host Sunderland in a must-win Europa League game, then visit Allegri's Napoli, with Rabiot out after a hamstring tear.</description>
   </item>
 </channel>
 </rss>
