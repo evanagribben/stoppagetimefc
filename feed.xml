@@ -6,7 +6,7 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 29 Dec 2026 20:23:47 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 01:30:38 +0000</lastBuildDate>
   <item>
     <title>The Weekly Real Madrid Digest: Mourinho shuts the January door and bets on the squad he has</title>
     <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-29.html</link>
@@ -22,6 +22,22 @@
     <category>The Weekly Barcelona Digest</category>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <description>Lamine Yamal is back in training as Barcelona open 2027 at an unbeaten Espanyol, chasing a 13th straight win with an eight-point lead in La Liga.</description>
+  </item>
+  <item>
+    <title>The Weekly Atletico Madrid Digest: Fifteen years, no new deal: Simeone's Atlético reach a crossroads</title>
+    <link>https://stoppagetimefc.com/editions/atletico-digest-2026-12-29.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/atletico-digest-2026-12-29.html</guid>
+    <category>The Weekly Atletico Madrid Digest</category>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Diego Simeone reached 15 years in charge of Atlético with his contract expiring in June 2027 and no renewal agreed, as a demanding January begins at Rayo Vallecano.</description>
+  </item>
+  <item>
+    <title>The Weekly Arsenal Digest: Nine shots, and a window that opens on Friday</title>
+    <link>https://stoppagetimefc.com/editions/arsenal-digest-2026-12-29.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/arsenal-digest-2026-12-29.html</guid>
+    <category>The Weekly Arsenal Digest</category>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Arsenal managed nine shots in a 1-1 draw at Crystal Palace and now go into a January window the club says it may not need to spend in.</description>
   </item>
   <item>
     <title>The Weekly Manchester United Digest: Out of the bottom three, but the climb has only started</title>
@@ -310,22 +326,6 @@
     <category>The Weekly Soccer Digest</category>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <description>The Premier League published 958 pages explaining why Manchester City were found guilty on 114 of 115 financial charges, and the appeal must conclude by December 24.</description>
-  </item>
-  <item>
-    <title>The Weekly Juventus Digest: Nine goals in four days: Juventus answer Como, and Monza is the next exam</title>
-    <link>https://stoppagetimefc.com/editions/juventus-digest-2026-12-10.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/juventus-digest-2026-12-10.html</guid>
-    <category>The Weekly Juventus Digest</category>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Juventus beat Udinese 4-0 and Hapoel Be'er Sheva 5-1 to ease the pressure on Spalletti before Monday's visit of Monza, the last of the board's three tests.</description>
-  </item>
-  <item>
-    <title>The Weekly Inter Digest: Late collapses leave Inter's defence in emergency</title>
-    <link>https://stoppagetimefc.com/editions/inter-digest-2026-12-10.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/inter-digest-2026-12-10.html</guid>
-    <category>The Weekly Inter Digest</category>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Inter lost 2-1 at Dortmund to a 95th-minute goal after a 4-4 at Frosinone, leaving a depleted defence in emergency before Torino.</description>
   </item>
 </channel>
 </rss>
