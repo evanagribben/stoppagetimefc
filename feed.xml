@@ -6,7 +6,31 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 16:27:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 22:24:05 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly PSG Digest: PSG ready a January bid for Kenan Yildiz as Juventus hold out for €100m-plus</title>
+    <link>https://stoppagetimefc.com/editions/psg-digest-2026-12-30.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/psg-digest-2026-12-30.html</guid>
+    <category>The Weekly PSG Digest</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description>PSG are preparing a January bid for Juventus forward Kenan Yildiz, who Juventus value at up to 120 million euros, as Paris return to training before Sunday at Lens.</description>
+  </item>
+  <item>
+    <title>The Weekly Borussia Dortmund Digest: Dortmund can say no in January. Summer is another matter</title>
+    <link>https://stoppagetimefc.com/editions/dortmund-digest-2026-12-30.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/dortmund-digest-2026-12-30.html</guid>
+    <category>The Weekly Borussia Dortmund Digest</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Dortmund insist Schlotterbeck stays this winter, but exit clauses for him and Nmecha, and suitors for Bellingham and Kobel, make June the real test.</description>
+  </item>
+  <item>
+    <title>The Weekly Bayern Munich Digest: Rashford, Tresoldi or nobody: the January call that will shape Bayern's season</title>
+    <link>https://stoppagetimefc.com/editions/bayern-digest-2026-12-30.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/bayern-digest-2026-12-30.html</guid>
+    <category>The Weekly Bayern Munich Digest</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description>With Kane out until spring and seven games in 22 days ahead, Bayern weigh a January move for Marcus Rashford or Nicolò Tresoldi against their bosses' distrust of winter signings.</description>
+  </item>
   <item>
     <title>The Weekly Real Madrid Digest: Mourinho shuts the January door and bets on the squad he has</title>
     <link>https://stoppagetimefc.com/editions/real-madrid-digest-2026-12-29.html</link>
@@ -302,30 +326,6 @@
     <category>The Weekly Manchester City Digest</category>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <description>City lost at Barcelona and drew 3-3 with Chelsea despite out-creating them, leaving them six points off Arsenal and 11th in Europe as their appeal opened in London.</description>
-  </item>
-  <item>
-    <title>The Weekly Liverpool Digest: Chances everywhere, goals nowhere: Liverpool's week of near-misses</title>
-    <link>https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/liverpool-digest-2026-12-14.html</guid>
-    <category>The Weekly Liverpool Digest</category>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Liverpool lost late to Porto and drew 0-0 with Leeds despite creating chances, leaving Iraola's side winless in three before Bournemouth visit in the Carabao Cup.</description>
-  </item>
-  <item>
-    <title>The Weekly Chelsea Digest: Forty-five minutes of the real Alonso, and the habit Chelsea cannot shake</title>
-    <link>https://stoppagetimefc.com/editions/chelsea-digest-2026-12-14.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/chelsea-digest-2026-12-14.html</guid>
-    <category>The Weekly Chelsea Digest</category>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Chelsea led Manchester City 3-2 with six minutes left before a Colwill own goal; Emegha is hurt and Aston Villa visit Stamford Bridge on December 21.</description>
-  </item>
-  <item>
-    <title>The Weekly Soccer Digest: 958 pages, one appeal, and the reckoning Manchester City cannot postpone</title>
-    <link>https://stoppagetimefc.com/editions/soccer-digest-2026-12-11.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/soccer-digest-2026-12-11.html</guid>
-    <category>The Weekly Soccer Digest</category>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description>The Premier League published 958 pages explaining why Manchester City were found guilty on 114 of 115 financial charges, and the appeal must conclude by December 24.</description>
   </item>
 </channel>
 </rss>
