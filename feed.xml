@@ -6,7 +6,23 @@
   <atom:link href="https://stoppagetimefc.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Independent weekly soccer newsletters.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 31 Dec 2026 10:33:48 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 18:06:32 +0000</lastBuildDate>
+  <item>
+    <title>The Weekly Inter Digest: Four days, two tests: Inter's 2027 starts with a chance to reel Lazio in</title>
+    <link>https://stoppagetimefc.com/editions/inter-digest-2026-12-31.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/inter-digest-2026-12-31.html</guid>
+    <category>The Weekly Inter Digest</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Inter restart against Sassuolo on Sunday and visit unbeaten leaders Lazio on Wednesday, five points behind, without Dimarco and with their defence under scrutiny.</description>
+  </item>
+  <item>
+    <title>The Weekly AC Milan Digest: No Gila, no Rabiot, no margin: Milan open 2027 at in-form Monza</title>
+    <link>https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-31.html</link>
+    <guid isPermaLink="true">https://stoppagetimefc.com/editions/ac-milan-digest-2026-12-31.html</guid>
+    <category>The Weekly AC Milan Digest</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Without Mario Gila and Adrien Rabiot, third-placed Milan start a nine-match January at in-form Monza on Saturday while chasing a centre-back and Endrick.</description>
+  </item>
   <item>
     <title>The Weekly PSG Digest: PSG ready a January bid for Kenan Yildiz as Juventus hold out for €100m-plus</title>
     <link>https://stoppagetimefc.com/editions/psg-digest-2026-12-30.html</link>
@@ -310,22 +326,6 @@
     <category>The Weekly Arsenal Digest</category>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <description>Arsenal host Manchester United on Sunday six points clear at the top, with the visitors 19th and 23 points behind, and Bukayo Saka still short of a competitive return.</description>
-  </item>
-  <item>
-    <title>The Weekly Manchester United Digest: Twenty-eight shots against, twenty-five for, one point</title>
-    <link>https://stoppagetimefc.com/editions/man-united-digest-2026-12-14.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-united-digest-2026-12-14.html</guid>
-    <category>The Weekly Manchester United Digest</category>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>United survived 28 Leipzig shots for a 1-1 draw, then lost 2-1 at Crystal Palace despite 25 shots of their own, and stay 19th before Arsenal.</description>
-  </item>
-  <item>
-    <title>The Weekly Manchester City Digest: Winning on the numbers, losing on the details</title>
-    <link>https://stoppagetimefc.com/editions/man-city-digest-2026-12-14.html</link>
-    <guid isPermaLink="true">https://stoppagetimefc.com/editions/man-city-digest-2026-12-14.html</guid>
-    <category>The Weekly Manchester City Digest</category>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>City lost at Barcelona and drew 3-3 with Chelsea despite out-creating them, leaving them six points off Arsenal and 11th in Europe as their appeal opened in London.</description>
   </item>
 </channel>
 </rss>
